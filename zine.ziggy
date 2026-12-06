@@ -1,7 +1,8 @@
 .zine_version = "0.14.1",
 .site = .simple(.{
     .title = "Welcome to Zine!",
-    .host_url = "https://light-cms.github.io/zine_blog/",
+    .host_url = "https://light-cms.github.io",
+    .url_path_prefix = "zine_blog",
     .content_dir_path = "content",
     .layouts_dir_path = "layouts",
     .assets_dir_path = "assets",
