@@ -1,4 +1,4 @@
-.zine_version = "0.14.0",
+.zine_version = "0.14.1",
 .site = .simple(.{
     .title = "Welcome to Zine!",
     .host_url = "https://example.com",
